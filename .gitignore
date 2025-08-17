@@ -1,14 +1,72 @@
 
-# Dependencies
-node_modules/
-npm-debug.log
-yarn-debug.log
-yarn-error.log
+# =============================================================================
+# COMPREHENSIVE .GITIGNORE FOR NEXT.JS PORTFOLIO PROJECT
+# =============================================================================
 
-# Build outputs
+# =============================================================================
+# DEPENDENCIES & PACKAGE MANAGERS
+# =============================================================================
+
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Package manager lock files (keep package-lock.json, ignore others if not used)
+# yarn.lock
+# pnpm-lock.yaml
+
+# Package manager cache and stores
+.npm
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+.pnpm-store/
+
+# =============================================================================
+# NEXT.JS & REACT SPECIFIC
+# =============================================================================
+
+# Next.js build output
+.next/
+out/
+
+# Next.js cache
+.next/cache/
+
+# SWC cache (Speedy Web Compiler used by Next.js)
+.swc/
+
+# Vercel deployment artifacts
+.vercel/
+.vercel.json
+
+# Static export
+out/
+
+# =============================================================================
+# BUILD OUTPUTS & ARTIFACTS
+# =============================================================================
+
+# General build directories
 dist/
 build/
-out/
+public/build/
+
+# Webpack bundles analysis
+bundle-analyzer-report.html
+
+# TypeScript build info
+*.tsbuildinfo
+.tsbuildinfo
+
+# =============================================================================
+# ENVIRONMENT & CONFIGURATION
+# =============================================================================
 
 # Environment variables
 .env
@@ -16,18 +74,257 @@ out/
 .env.development.local
 .env.test.local
 .env.production.local
+.env.*.local
 
-# Editor files
-.vscode/
-.idea/
-*.swp
-*~
-.DS_Store
+# Local configuration
+.env.example
+config.local.js
+config.local.json
 
-# Coverage
+# =============================================================================
+# DEVELOPMENT TOOLS & CACHES
+# =============================================================================
+
+# ESLint cache
+.eslintcache
+
+# Prettier cache
+.prettiercache
+
+# Stylelint cache
+.stylelintcache
+
+# PostCSS cache
+.postcssrc.js.cache
+
+# Tailwind CSS cache
+.tailwindcss-cache
+
+# Turbo cache
+.turbo/
+
+# Rush temporary files
+common/temp/
+
+# =============================================================================
+# TESTING & COVERAGE
+# =============================================================================
+
+# Jest coverage
 coverage/
+.nyc_output/
+
+# Test results
+test-results/
+junit.xml
+
+# Playwright test results
+test-results/
+playwright-report/
+playwright/.cache/
+
+# =============================================================================
+# LOGS & TEMPORARY FILES
+# =============================================================================
 
 # Logs
 logs/
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Temporary directories
+tmp/
+temp/
+.tmp/
+.temp/
+
+# =============================================================================
+# OPERATING SYSTEM FILES
+# =============================================================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# =============================================================================
+# IDE & EDITOR FILES
+# =============================================================================
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+
+# JetBrains IDEs (IntelliJ, WebStorm, etc.)
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Nano
+*.save
+*.swp
+
+# =============================================================================
+# DEPLOYMENT & PLATFORM FILES
+# =============================================================================
+
+# Vercel
+.vercel/
+
+# Netlify
+.netlify/
+
+# Firebase
+.firebase/
+firebase-debug.log
+firestore-debug.log
+
+# AWS
+.aws-sam/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Kubernetes
+*.kubeconfig
+
+# =============================================================================
+# SECURITY & SENSITIVE FILES
+# =============================================================================
+
+# SSL certificates
+*.pem
+*.key
+*.crt
+*.csr
+
+# SSH keys
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# GPG keys
+*.gpg
+*.asc
+
+# =============================================================================
+# MISCELLANEOUS
+# =============================================================================
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Archive files (unless specifically needed)
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Database files (if any)
+*.sqlite
+*.sqlite3
+*.db
+
+# Cache directories
+.cache/
+.parcel-cache/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env.test
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# yarn v2
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
 
